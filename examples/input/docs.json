@@ -1,0 +1,36 @@
+[
+  {
+    "doc_id": "TI-20260817-001",
+    "store_id": "BJ-001",
+    "store_name": "北京旗舰店",
+    "old_gold_weight": 15.2,
+    "purity": "999",
+    "new_gold_price": 8200.00,
+    "labor_fee": 300.00,
+    "new_product_code": "G-NECK-001",
+    "old_product_code": "",
+    "trade_time": "2026-08-17T10:15:00+08:00"
+  },
+  {
+    "doc_id": "TI-20260817-002",
+    "store_id": "SH-002",
+    "store_name": "上海南京东路店",
+    "old_gold_weight": 8.5,
+    "purity": "750",
+    "new_gold_price": 4380.00,
+    "labor_fee": 150.00,
+    "new_product_code": "G-RING-003",
+    "trade_time": "2026-08-17T14:30:00+08:00"
+  },
+  {
+    "doc_id": "TI-20260817-003",
+    "store_id": "BJ-001",
+    "store_name": "北京旗舰店",
+    "old_gold_weight": 6.0,
+    "purity": "333",
+    "new_gold_price": 3120.00,
+    "labor_fee": 100.00,
+    "new_product_code": "G-RING-003",
+    "trade_time": "2026-08-17T16:00:00+08:00"
+  }
+]

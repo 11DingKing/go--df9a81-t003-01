@@ -1,0 +1,29 @@
+{
+  "price": {
+    "benchmark_price": 520.00,
+    "window": {
+      "start": "2026-08-17T00:00:00+08:00",
+      "end": "2026-08-17T23:59:59+08:00"
+    }
+  },
+  "purities": [
+    {"code": "999", "label": "足金999", "factor": 0.995},
+    {"code": "916", "label": "22K金", "factor": 0.916},
+    {"code": "750", "label": "18K金", "factor": 0.750},
+    {"code": "585", "label": "14K金", "factor": 0.585}
+  ],
+  "tax": {
+    "vat_rate": 0.13,
+    "price_inclusive": true,
+    "surtax_rate": 0.12,
+    "consumption_rate": 0.05,
+    "tax_base": "difference"
+  },
+  "inventory": {
+    "products": [
+      {"code": "G-NECK-001", "name": "足金项链", "weight": 12.5, "base_price": 6500.00},
+      {"code": "G-BRAC-002", "name": "足金手镯", "weight": 25.0, "base_price": 13000.00},
+      {"code": "G-RING-003", "name": "足金戒指", "weight": 6.0, "base_price": 3120.00}
+    ]
+  }
+}
