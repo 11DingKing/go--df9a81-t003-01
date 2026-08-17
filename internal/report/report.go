@@ -111,9 +111,9 @@ func (r *Report) writeReconciliationCSV(path string) error {
 	if err != nil {
 		return err
 	}
+	defer f.Close()
 	w := csv.NewWriter(f)
 	defer w.Flush()
-	defer f.Close()
 	if err := w.Write([]string{"doc_id", "store_id", "store_name", "old_gold_weight", "purity", "old_gold_discount", "new_product_code", "new_product_price", "labor_fee", "exchange_diff", "vat", "surtax", "consumption", "total_tax", "net_receivable"}); err != nil {
 		return err
 	}
